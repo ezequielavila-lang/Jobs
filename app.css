@@ -890,3 +890,108 @@ body[data-theme="dark"] .metric-row>div{
   }
   .gif-credit{bottom:78px}
 }
+
+/* TikTok-style rotating dancing-dog clips */
+.viral-dog-dance #danceGif{
+  transition:opacity .24s ease,transform .24s ease;
+}
+
+.viral-dog-dance #danceGif.changing{
+  opacity:.15;
+  transform:scale(.96);
+}
+
+.tiktok-copy{
+  position:absolute;
+  z-index:7;
+  left:9px;
+  right:62px;
+  bottom:24px;
+  display:flex;
+  flex-direction:column;
+  gap:3px;
+  color:#fff;
+  text-shadow:0 2px 7px #101820;
+  pointer-events:none;
+}
+
+.tiktok-copy b{
+  font-size:10px;
+  line-height:1.2;
+}
+
+.tiktok-copy span{
+  max-width:170px;
+  font-size:8px;
+  line-height:1.35;
+}
+
+.tiktok-copy small{
+  font-size:7px;
+  opacity:.9;
+}
+
+.tiktok-reactions{
+  position:absolute;
+  z-index:7;
+  right:7px;
+  bottom:27px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:7px;
+  color:#fff;
+  text-shadow:0 2px 7px #101820;
+  font-size:14px;
+  pointer-events:none;
+}
+
+.tiktok-reactions span{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  line-height:1;
+}
+
+.tiktok-reactions b{
+  margin-top:3px;
+  font-size:7px;
+}
+
+.dance-dots{
+  position:absolute;
+  z-index:8;
+  left:50%;
+  bottom:7px;
+  display:flex;
+  gap:4px;
+  transform:translateX(-50%);
+}
+
+.dance-dots button{
+  width:5px;
+  height:5px;
+  padding:0;
+  border:0;
+  border-radius:50%;
+  background:#ffffff88;
+  box-shadow:0 1px 3px #101820;
+  cursor:pointer;
+  transition:width .18s ease,background .18s ease;
+}
+
+.dance-dots button.active{
+  width:14px;
+  border-radius:99px;
+  background:#fff;
+}
+
+@media(max-width:430px){
+  .tiktok-copy{right:48px;bottom:20px}
+  .tiktok-copy b{font-size:8px}
+  .tiktok-copy span{font-size:7px}
+  .tiktok-copy small{font-size:6px}
+  .tiktok-reactions{bottom:22px;font-size:11px}
+  .tiktok-reactions b{font-size:6px}
+  .dance-dots{bottom:5px}
+}
