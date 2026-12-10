@@ -995,3 +995,43 @@ body[data-theme="dark"] .metric-row>div{
   .tiktok-reactions b{font-size:6px}
   .dance-dots{bottom:5px}
 }
+
+/* Full-size, original-photo-free rotating dog clips */
+.hero-image .viral-dog-dance{
+  left:50%;
+  bottom:52px;
+  width:min(88%,520px);
+  max-width:520px;
+  height:78%;
+  min-height:300px;
+  transform:translateX(-50%);
+  border-width:7px;
+  border-radius:28px;
+}
+
+.hero-image .viral-dog-dance img{
+  object-position:center;
+}
+
+@media(max-width:760px){
+  .hero-image .viral-dog-dance{
+    bottom:48px;
+    width:min(86%,430px);
+    height:72%;
+    min-height:250px;
+    border-width:5px;
+    border-radius:22px;
+  }
+  .hero-image .viral-dog-dance img{border-radius:16px}
+  .gif-credit{bottom:82px}
+}
+
+@media(max-width:430px){
+  .hero-image .viral-dog-dance{
+    bottom:44px;
+    width:90%;
+    height:68%;
+    min-height:220px;
+  }
+  .gif-credit{bottom:72px}
+}
