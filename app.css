@@ -692,3 +692,149 @@ body[data-theme="dark"] .metric-row>div{
   transform:none;
   animation:none;
 }
+
+/* Restore the original dog face and improve the dance character */
+.hero-image .viral-dog-dance{display:none}
+.dance-character.original-dog{
+  display:block;
+  bottom:68px;
+  width:250px;
+  height:355px;
+  filter:drop-shadow(0 18px 24px rgba(23,59,67,.16));
+}
+
+.original-dog .dancer-head{
+  left:37px;
+  top:8px;
+  width:176px;
+  height:176px;
+  border-width:6px;
+  border-radius:50%;
+  box-shadow:
+    0 15px 34px rgba(23,59,67,.32),
+    inset 0 0 0 2px rgba(255,255,255,.78);
+  background:#eadbc2;
+}
+
+.original-dog .dancer-head img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:50% 53%;
+  filter:saturate(1.12) contrast(1.06) brightness(1.03);
+  image-rendering:auto;
+}
+
+.original-dog .dancer-ear{
+  position:absolute;
+  z-index:4;
+  top:10px;
+  width:72px;
+  height:96px;
+  border:5px solid #173b43;
+  background:linear-gradient(145deg,#d5bf98,#806846);
+  box-shadow:inset -8px -8px 16px rgba(23,59,67,.16);
+}
+
+.original-dog .dancer-ear.left{
+  left:20px;
+  border-radius:64% 36% 58% 42%;
+  transform:rotate(-26deg);
+  clip-path:polygon(100% 0,100% 100%,8% 82%,28% 42%);
+  transform-origin:80% 80%;
+  animation:leftEar 1.05s ease-in-out infinite;
+}
+
+.original-dog .dancer-ear.right{
+  right:20px;
+  border-radius:36% 64% 42% 58%;
+  transform:rotate(26deg);
+  clip-path:polygon(0 0,92% 42%,72% 82%,0 100%);
+  transform-origin:20% 80%;
+  animation:rightEar 1.05s ease-in-out infinite;
+}
+
+.original-dog .dancer-body{
+  left:61px;
+  top:160px;
+  width:128px;
+  height:128px;
+  border-radius:58px 58px 42px 42px;
+  background:
+    radial-gradient(circle at 30% 24%,rgba(255,255,255,.8),transparent 18%),
+    linear-gradient(145deg,#d9c39c,#a98e68);
+  border-color:#173b43;
+  box-shadow:
+    inset -14px -14px 0 rgba(92,72,48,.16),
+    0 12px 22px rgba(23,59,67,.12);
+}
+
+.original-dog .dancer-collar{
+  width:82px;
+  height:27px;
+  background:#f2d56b;
+  box-shadow:0 4px 8px rgba(23,59,67,.16);
+}
+
+.original-dog .dancer-arm{
+  top:183px;
+  width:46px;
+  height:118px;
+  background:linear-gradient(145deg,#d8c29d,#a88d67);
+}
+
+.original-dog .dancer-arm.left{left:26px}
+.original-dog .dancer-arm.right{right:26px}
+
+.original-dog .dancer-arm i{
+  background:#dcc8a5;
+}
+
+.original-dog .dancer-leg{
+  top:264px;
+  width:50px;
+  height:72px;
+  background:linear-gradient(145deg,#dac49e,#a88d67);
+}
+
+.original-dog .dancer-leg.left{left:69px}
+.original-dog .dancer-leg.right{right:69px}
+
+@keyframes leftEar{
+  0%,100%{transform:rotate(-26deg) translateY(0)}
+  25%{transform:rotate(-38deg) translateY(-5px)}
+  50%{transform:rotate(-19deg) translateY(2px)}
+  75%{transform:rotate(-34deg) translateY(-4px)}
+}
+
+@keyframes rightEar{
+  0%,100%{transform:rotate(26deg) translateY(0)}
+  25%{transform:rotate(34deg) translateY(-4px)}
+  50%{transform:rotate(19deg) translateY(2px)}
+  75%{transform:rotate(38deg) translateY(-5px)}
+}
+
+@media(max-width:760px){
+  .dance-character.original-dog{
+    bottom:52px;
+    width:230px;
+    height:325px;
+  }
+  .original-dog .dancer-head{
+    left:34px;
+    width:162px;
+    height:162px;
+  }
+  .original-dog .dancer-body{
+    left:57px;
+    top:147px;
+  }
+  .original-dog .dancer-arm{
+    top:168px;
+  }
+  .original-dog .dancer-leg{
+    top:248px;
+  }
+  .original-dog .dancer-ear.left{left:18px}
+  .original-dog .dancer-ear.right{right:18px}
+}
