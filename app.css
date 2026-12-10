@@ -418,3 +418,259 @@ body[data-theme="dark"] .metric-row>div{
     animation:none
   }
 }
+
+/* Standing, fully animated Chief Chill Officer */
+.dance-character{
+  position:absolute;
+  z-index:2;
+  left:50%;
+  bottom:78px;
+  width:230px;
+  height:330px;
+  transform:translateX(-50%);
+  transform-origin:50% 90%;
+  animation:characterBoogie 1.05s cubic-bezier(.45,.05,.55,.95) infinite;
+}
+
+.dancer-shadow{
+  position:absolute;
+  z-index:-1;
+  left:39px;
+  bottom:-4px;
+  width:152px;
+  height:24px;
+  border-radius:50%;
+  background:#173b4355;
+  filter:blur(6px);
+  animation:standingShadow 1.05s ease-in-out infinite;
+}
+
+.dancer-head{
+  position:absolute;
+  z-index:5;
+  left:42px;
+  top:0;
+  width:146px;
+  height:146px;
+  overflow:hidden;
+  border:7px solid #fffdf7;
+  border-radius:50%;
+  background:#d8c7a1;
+  box-shadow:0 12px 28px #173b4338;
+  transform-origin:50% 82%;
+  animation:headGroove 1.05s ease-in-out infinite;
+}
+
+.dancer-head img{
+  width:100%;
+  height:100%;
+  max-width:none;
+  object-fit:cover;
+  object-position:50% 58%;
+  border-radius:50%;
+  filter:saturate(1.06);
+  animation:none;
+  transform:none;
+}
+
+.dancer-body{
+  position:absolute;
+  z-index:3;
+  left:64px;
+  top:126px;
+  width:102px;
+  height:132px;
+  border:5px solid #173b43;
+  border-radius:52px 52px 38px 38px;
+  background:linear-gradient(145deg,#b9e1d2,#75a89b);
+  box-shadow:inset -10px -12px 0 #5d938638;
+  transform-origin:50% 15%;
+  animation:bodySway 1.05s ease-in-out infinite;
+}
+
+.dancer-collar{
+  position:absolute;
+  left:50%;
+  top:-5px;
+  width:70px;
+  height:25px;
+  display:grid;
+  place-items:center;
+  transform:translateX(-50%);
+  border:3px solid #173b43;
+  border-radius:6px 6px 18px 18px;
+  background:#fff5b8;
+  color:#173b43;
+  font-size:8px;
+  font-weight:900;
+  letter-spacing:1px;
+}
+
+.dancer-arm{
+  position:absolute;
+  z-index:2;
+  top:151px;
+  width:42px;
+  height:112px;
+  border:5px solid #173b43;
+  border-radius:24px;
+  background:#e7cda9;
+  transform-origin:50% 12%;
+}
+
+.dancer-arm i{
+  position:absolute;
+  left:-10px;
+  bottom:-19px;
+  width:52px;
+  height:45px;
+  border:5px solid #173b43;
+  border-radius:50% 50% 45% 45%;
+  background:#f4dfbb;
+}
+
+.dancer-arm i:before,
+.dancer-arm i:after{
+  content:'';
+  position:absolute;
+  bottom:-7px;
+  width:7px;
+  height:20px;
+  border-radius:8px;
+  background:#173b43;
+}
+
+.dancer-arm i:before{left:8px;transform:rotate(-15deg)}
+.dancer-arm i:after{right:8px;transform:rotate(15deg)}
+
+.dancer-arm.left{
+  left:34px;
+  transform:rotate(48deg);
+  animation:leftPaw 1.05s ease-in-out infinite;
+}
+
+.dancer-arm.right{
+  right:34px;
+  transform:rotate(-48deg);
+  animation:rightPaw 1.05s ease-in-out infinite;
+}
+
+.dancer-leg{
+  position:absolute;
+  z-index:1;
+  top:239px;
+  width:48px;
+  height:78px;
+  border:5px solid #173b43;
+  border-radius:22px 22px 26px 26px;
+  background:#e7cda9;
+  transform-origin:50% 8%;
+}
+
+.dancer-leg i{
+  position:absolute;
+  left:-14px;
+  bottom:-20px;
+  width:69px;
+  height:33px;
+  border:5px solid #173b43;
+  border-radius:28px 28px 16px 16px;
+  background:#fffdf7;
+}
+
+.dancer-leg.left{
+  left:68px;
+  transform:rotate(10deg);
+  animation:leftStep 1.05s ease-in-out infinite;
+}
+
+.dancer-leg.right{
+  right:68px;
+  transform:rotate(-10deg);
+  animation:rightStep 1.05s ease-in-out infinite;
+}
+
+.hero-image .image-caption,
+.hero-image .image-sticker{
+  z-index:8;
+}
+
+@keyframes characterBoogie{
+  0%,100%{transform:translateX(-50%) translateY(4px) rotate(-3deg)}
+  25%{transform:translateX(-50%) translateY(-12px) rotate(4deg)}
+  50%{transform:translateX(-50%) translateY(3px) rotate(-4deg)}
+  75%{transform:translateX(-50%) translateY(-13px) rotate(3deg)}
+}
+
+@keyframes headGroove{
+  0%,100%{transform:rotate(-7deg) translateX(-3px)}
+  25%{transform:rotate(7deg) translateX(4px) translateY(-3px)}
+  50%{transform:rotate(8deg) translateX(5px)}
+  75%{transform:rotate(-8deg) translateX(-5px) translateY(-3px)}
+}
+
+@keyframes bodySway{
+  0%,100%{transform:rotate(-5deg) scaleY(.98)}
+  25%,75%{transform:rotate(5deg) scaleY(1)}
+  50%{transform:rotate(-7deg) scaleY(.96)}
+}
+
+@keyframes leftPaw{
+  0%,100%{transform:rotate(48deg)}
+  25%{transform:rotate(122deg) translateY(-8px)}
+  50%{transform:rotate(38deg)}
+  75%{transform:rotate(112deg) translateY(-10px)}
+}
+
+@keyframes rightPaw{
+  0%,100%{transform:rotate(-48deg)}
+  25%{transform:rotate(-112deg) translateY(-10px)}
+  50%{transform:rotate(-38deg)}
+  75%{transform:rotate(-122deg) translateY(-8px)}
+}
+
+@keyframes leftStep{
+  0%,100%{transform:rotate(12deg) translateY(0)}
+  25%{transform:rotate(-18deg) translateY(-8px)}
+  50%{transform:rotate(24deg) translateY(0)}
+  75%{transform:rotate(-10deg) translateY(-7px)}
+}
+
+@keyframes rightStep{
+  0%,100%{transform:rotate(-12deg) translateY(0)}
+  25%{transform:rotate(18deg) translateY(-7px)}
+  50%{transform:rotate(-24deg) translateY(0)}
+  75%{transform:rotate(10deg) translateY(-8px)}
+}
+
+@keyframes standingShadow{
+  0%,100%{transform:scaleX(.78);opacity:.38}
+  25%,75%{transform:scaleX(1.05);opacity:.55}
+  50%{transform:scaleX(.82);opacity:.42}
+}
+
+@media(max-width:760px){
+  .dance-character{
+    bottom:58px;
+    width:210px;
+    height:300px;
+    transform:translateX(-50%) scale(.9);
+  }
+  @keyframes characterBoogie{
+    0%,100%{transform:translateX(-50%) scale(.9) translateY(4px) rotate(-3deg)}
+    25%{transform:translateX(-50%) scale(.9) translateY(-12px) rotate(4deg)}
+    50%{transform:translateX(-50%) scale(.9) translateY(3px) rotate(-4deg)}
+    75%{transform:translateX(-50%) scale(.9) translateY(-13px) rotate(3deg)}
+  }
+}
+
+@media(prefers-reduced-motion:reduce){
+  .dance-character,
+  .dancer-shadow,
+  .dancer-head,
+  .dancer-body,
+  .dancer-arm,
+  .dancer-leg{
+    animation:none
+  }
+}
