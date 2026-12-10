@@ -1052,8 +1052,8 @@ body[data-theme="dark"] .metric-row>div{
 }
 
 .game-bubble{
-  width:46px;
-  height:46px;
+  width:58px;
+  height:58px;
   border:2px solid #ffffffdb;
   border-radius:50%;
   background:
@@ -1074,8 +1074,8 @@ body[data-theme="dark"] .metric-row>div{
 }
 
 .game-bubble.large{
-  width:54px;
-  height:54px;
+  width:64px;
+  height:64px;
   font-size:18px;
 }
 
@@ -1096,8 +1096,8 @@ body[data-theme="dark"] .metric-row>div{
 }
 
 .game-bubble.bonus{
-  width:50px;
-  height:50px;
+  width:60px;
+  height:60px;
   border-color:#fffad0;
   background:radial-gradient(circle at 30% 24%,#fffef0,#ffe68e 48%,#edaa53);
   box-shadow:0 0 22px #f6cf63aa,0 8px 18px #aa784438;
@@ -1137,19 +1137,25 @@ body[data-theme="dark"] .metric-row>div{
 }
 
 @keyframes bubbleFloat{
-  0%{transform:translateY(5px) translateX(-3px)}
-  50%{transform:translateY(-10px) translateX(4px)}
-  100%{transform:translateY(-18px) translateX(-2px)}
+  0%{transform:translate(-12px,7px)}
+  25%{transform:translate(var(--drift-x,14px),-8px)}
+  50%{transform:translate(10px,-16px)}
+  75%{transform:translate(-14px,-6px)}
+  100%{transform:translate(-8px,4px)}
 }
 
 @media(max-width:760px){
   .game-stage{cursor:default}
   .game-bubble{
-    width:42px;
-    height:42px;
+    width:52px;
+    height:52px;
   }
   .game-bubble.large{
-    width:48px;
-    height:48px;
+    width:58px;
+    height:58px;
+  }
+  .game-bubble.bonus{
+    width:54px;
+    height:54px;
   }
 }
