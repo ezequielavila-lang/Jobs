@@ -78,14 +78,19 @@ cats:['135QXxqZ9d0QGk','PfPgPP9VX3m5O05sba','D10MRUuHblyFfRzQiQ','RWBZxJyIpxBh5Z
 };
 const clips=[...new Set([...clipGroups.cats,...clipGroups.memes,...clipGroups.reactions,...clipGroups.dance,'t6Lgcn2hVB8OlcGeqs'])].slice(0,100);
 let current=0,paused=window.matchMedia('(prefers-reduced-motion: reduce)').matches,timer=null,startPoint=null;
+let imageRequest=0;
 const render=()=>{
 const id=clips[current];
-image.src=`https://media.giphy.com/media/${id}/giphy.gif`;
+const request=++imageRequest;
+image.classList.add('changing');
 image.alt=`Animated clip ${current+1} of ${clips.length}`;
 count.textContent=`Clip ${current+1} of ${clips.length}`;
 source.href=`https://giphy.com/gifs/${id}`;
 previous.disabled=clips.length<2;
 next.disabled=clips.length<2;
+image.onload=()=>{if(request===imageRequest)image.classList.remove('changing')};
+image.onerror=()=>{if(request===imageRequest){image.classList.remove('changing');count.textContent=`Clip ${current+1} of ${clips.length} · unavailable`}};
+image.src=`https://media.giphy.com/media/${id}/giphy.gif`;
 };
 const stop=()=>{clearInterval(timer);timer=null};
 const start=()=>{stop();if(!paused&&!document.hidden)timer=setInterval(()=>show(current+1),10000)};
