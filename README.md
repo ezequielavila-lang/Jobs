@@ -9,6 +9,7 @@ A planner for students balancing school, work, deadlines, and time to reset.
 - **Reset room** — focus timer, guided breathing, and Bubble Garden, with bonus stars, streak points, and animated pop effects.
 - **Toolkit** — planning prompts, copyable scripts, and saveable stress-relief links from the NHS, CDC, and NIMH.
 - **Sources & Proof** — survey findings, research links, and a before/after pilot log for tracking task time, missed deadlines, overwhelm, and usefulness. Pilot results are self-reported and are not proof that the app caused a change.
+- **Portfolio** — a student-named case study covering the project challenge, product features, design process, and evidence.
 
 ## Keyboard shortcuts
 
