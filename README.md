@@ -6,7 +6,7 @@ A planner for students balancing school, work, deadlines, and time to reset.
 
 - **Home** — weekly overview, next tasks, Chill Dude, a mood check-in, dark theme toggle, and a Bubble Garden game promo with sharing.
 - **Planner** — browse weeks, add or edit tasks, set priorities, and filter by category or status. Add repeating weekly work shifts, include a travel buffer, and see heads-up warnings when school deadlines land on busy shift days.
-- **Reset room** — focus timer, guided breathing, and Bubble Garden, with bonus stars, streak points, and animated pop effects.
+- **Reset room** — focus timer, guided breathing, Bubble Garden, and a synthesized comedy soundboard, with bonus stars, streak points, and animated pop effects.
 - **Toolkit** — planning prompts, copyable scripts, and saveable stress-relief links from the NHS, CDC, and NIMH.
 - **Sources & Proof** — survey findings, research links, and a before/after pilot log for tracking task time, missed deadlines, overwhelm, and usefulness. Pilot results are self-reported and are not proof that the app caused a change.
 - **Portfolio** — a student-named case study covering the project challenge, product features, design process, and evidence.
@@ -19,6 +19,14 @@ A planner for students balancing school, work, deadlines, and time to reset.
 The Bubble Garden share button works on a published site. Local preview links are device-only, so the app asks you to publish before sharing them.
 
 ## Preview in VS Code
+
+The easiest preview is the built-in Node server. Open a terminal in this folder and run:
+
+```powershell
+npm start
+```
+
+Then open `http://127.0.0.1:3000/index.html`. The server uses only Node and does not require Python or extra packages.
 
 This project is set up for Microsoft's **Live Preview** extension (`ms-vscode.live-server`). Open this folder as your VS Code workspace so Live Preview can serve the images, styles, and scripts from the project root.
 

@@ -1,0 +1,8 @@
+{
+  "livePreview.serverRoot": "",
+  "livePreview.defaultPreviewPath": "index.html",
+  "livePreview.autoRefreshPreview": "On All Changes in Editor",
+  "livePreview.openPreviewTarget": "Embedded Preview",
+  "livePreview.portNumber": 3000,
+  "livePreview.useIntegratedBrowser": true
+}

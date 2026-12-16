@@ -4,9 +4,8 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#173b43">
-  <title>Chill Zone — Portfolio</title>
+  <title>Chill Zone — Student Project</title>
   <link rel="stylesheet" href="app.css">
-  <script defer src="/_vercel/insights/script.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body data-page="portfolio">
@@ -31,114 +30,98 @@
       <button type="button" class="mobile-menu" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
     </header>
 
-    <main>
+    <main class="portfolio-page">
       <section class="portfolio-hero">
         <div class="portfolio-hero-copy">
-          <div class="eyebrow"><span class="live-dot"></span> PRODUCT DESIGN CASE STUDY · STUDENT</div>
+          <div class="portfolio-kicker"><span></span> STUDENT PROJECT <i>·</i> PRODUCT DESIGN</div>
           <h1>Chill Zone</h1>
-          <p class="portfolio-lede">A warm, practical planning companion for students balancing school, work, deadlines, and real life.</p>
-          <div class="portfolio-actions">
-            <a class="button primary" href="index.html">Explore the app ↗</a>
-            <a class="button secondary" href="evidence.html">View research &amp; proof</a>
+          <p class="portfolio-lede">A calmer way to handle the week when school, work, and life all need your attention.</p>
+          <div class="portfolio-hero-links">
+            <a class="portfolio-primary-link" href="planner.html">Take a look around <span aria-hidden="true">↗</span></a>
+            <a class="portfolio-secondary-link" href="evidence.html">Research &amp; results</a>
           </div>
+          <div class="portfolio-project-note"><span>THE IDEA</span><b>Plan the week. Make room to reset.</b></div>
         </div>
-        <div class="portfolio-hero-card" aria-label="Chill Zone project overview">
-          <div class="portfolio-window-bar"><span></span><span></span><span></span></div>
-          <div class="portfolio-preview">
-            <div>
-              <span class="portfolio-preview-label">THIS WEEK</span>
-              <strong>Make it doable.</strong>
-            </div>
-            <div class="portfolio-preview-list">
-              <span><i class="school"></i> Biology notes</span>
-              <span><i class="work"></i> Evening shift</span>
-              <span><i class="life"></i> Take a real break</span>
-            </div>
-          </div>
+        <div class="portfolio-photo">
+          <div class="portfolio-photo-accent" aria-hidden="true">SMALL STEPS<br>STILL COUNT</div>
+          <img src="frenchie-sidekick.png" alt="Chill Zone's friendly French bulldog sidekick">
+          <div class="portfolio-photo-caption"><span>MEET THE CHIEF CHILL OFFICER</span><b>Here for the little wins.</b></div>
         </div>
       </section>
 
-      <section class="portfolio-stats" aria-label="Project snapshot">
-        <article><span>12</span><p>student survey<br>responses</p></article>
-        <article><span>5</span><p>connected<br>app areas</p></article>
-        <article><span>66.7%</span><p>reported feeling<br>overwhelmed</p></article>
-        <article><span>1</span><p>clear weekly<br>plan</p></article>
+      <section class="portfolio-facts" aria-label="Project details">
+        <div><span>PROJECT</span><b>Student planning companion</b></div>
+        <div><span>MADE FOR</span><b>Students balancing school + jobs</b></div>
+        <div><span>WHERE IT STANDS</span><b><i></i> Working prototype · impact not measured</b></div>
       </section>
 
-      <section class="portfolio-section">
-        <div class="portfolio-section-head">
-          <div>
-            <div class="eyebrow">THE CHALLENGE</div>
-            <h2>Busy weeks should not feel harder to manage than the work itself.</h2>
-          </div>
-          <p>Students working alongside school often keep schoolwork, shifts, travel, deadlines, and stress in separate places. The result is an overloaded mind and little room to decide what comes next.</p>
+      <section class="portfolio-problem">
+        <div class="portfolio-section-heading">
+          <span class="portfolio-eyebrow">01 <i> / </i> THE CHALLENGE</span>
+          <h2>One week. A lot of moving parts.</h2>
         </div>
-        <div class="portfolio-challenge-grid">
-          <article><span>01</span><h3>Too many competing deadlines</h3><p>Assignments and shifts compete for the same limited time.</p></article>
-          <article><span>02</span><h3>Planning feels overwhelming</h3><p>Traditional to-do apps show everything, but do not help users decide where to begin.</p></article>
-          <article><span>03</span><h3>Rest gets treated as optional</h3><p>Breaks are often the first thing removed when a week gets full.</p></article>
+        <div class="portfolio-problem-copy">
+          <p>Assignments, shift times, travel, and personal time can be hard to juggle when they live in different places. Student survey notes also surfaced overwhelm, rush hour, and difficult customer interactions.</p>
+          <a href="evidence.html">What students said <span aria-hidden="true">↗</span></a>
         </div>
       </section>
 
-      <section class="portfolio-section portfolio-solution">
-        <div class="portfolio-section-head">
-          <div>
-            <div class="eyebrow">THE PRODUCT</div>
-            <h2>One calm place to plan, pause, and get perspective.</h2>
-          </div>
-          <p>Chill Zone combines a weekly task system with work shifts, gentle guidance, stress-relief tools, and honest research context.</p>
+      <section class="portfolio-survey">
+        <div class="portfolio-survey-number"><strong>8<span>/12</span></strong><span>surveyed students felt overwhelmed</span></div>
+        <div class="portfolio-survey-copy">
+          <span class="portfolio-eyebrow">A REAL SIGNAL, NOT A SUCCESS CLAIM</span>
+          <p>The survey helped define the problem. It’s a small, self-reported sample—and it doesn’t tell us whether Chill Zone has helped yet.</p>
         </div>
-        <div class="portfolio-feature-grid">
-          <article><div class="portfolio-feature-icon lilac">▦</div><h3>Weekly planner</h3><p>Add tasks, set estimates and priorities, track completion, and filter the week by category or status.</p></article>
-          <article><div class="portfolio-feature-icon peach">◷</div><h3>Work + travel view</h3><p>Recurring shifts and travel buffers reveal potential deadline conflicts before they become surprises.</p></article>
-          <article><div class="portfolio-feature-icon mint">☁</div><h3>Reset tools</h3><p>Timers, breathing exercises, grounding prompts, and Bubble Garden create a low-pressure pause.</p></article>
-          <article><div class="portfolio-feature-icon blue">✦</div><h3>Built-in support</h3><p>Chill Dude gives small, local suggestions based on saved tasks without presenting itself as live AI.</p></article>
+        <div class="portfolio-survey-dots" aria-label="8 out of 12 respondents"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </section>
+
+      <section class="portfolio-response">
+        <div class="portfolio-section-heading">
+          <span class="portfolio-eyebrow">02 <i> / </i> THE RESPONSE</span>
+          <h2>Keep the plan useful.<br><em>Keep the pressure low.</em></h2>
+        </div>
+        <div class="portfolio-feature-list">
+          <article>
+            <span class="portfolio-feature-icon icon-lilac" aria-hidden="true">▦</span>
+            <div><h3>See school and work together</h3><p>Put assignments and recurring shifts on one weekly calendar. Add priorities, due times, and time estimates.</p></div>
+            <a href="planner.html" aria-label="Explore the weekly planner">↗</a>
+          </article>
+          <article>
+            <span class="portfolio-feature-icon icon-peach" aria-hidden="true">◷</span>
+            <div><h3>Leave time for the shift, too</h3><p>Add a travel buffer to recurring work shifts and get a heads-up when a school deadline shares the day.</p></div>
+            <a href="planner.html" aria-label="Explore shifts in the planner">↗</a>
+          </article>
+          <article>
+            <span class="portfolio-feature-icon icon-mint" aria-hidden="true">☁</span>
+            <div><h3>Make a break part of the plan</h3><p>Use a focus timer, breathing guide, grounding prompts, or Bubble Garden for a short reset.</p></div>
+            <a href="reset.html" aria-label="Visit the Reset Room">↗</a>
+          </article>
         </div>
       </section>
 
-      <section class="portfolio-section portfolio-process">
-        <div class="portfolio-section-head">
-          <div>
-            <div class="eyebrow">THE PROCESS</div>
-            <h2>Designed from lived pressure to practical support.</h2>
-          </div>
+      <section class="portfolio-principles">
+        <div class="portfolio-section-heading">
+          <span class="portfolio-eyebrow">03 <i> / </i> BUILT WITH CARE</span>
+          <h2>Supportive by design.</h2>
         </div>
-        <div class="portfolio-process-grid">
-          <article><span>Discover</span><h3>Listen for patterns</h3><p>Review student experiences with overwhelm, customers, rush hours, and deadlines.</p></article>
-          <article><span>Define</span><h3>Frame the real need</h3><p>Design for visibility and action, not maximum productivity or perfect schedules.</p></article>
-          <article><span>Build</span><h3>Create the weekly system</h3><p>Connect tasks, recurring shifts, priorities, alerts, timers, and reset activities.</p></article>
-          <article><span>Measure</span><h3>Stay honest</h3><p>Collect survey evidence and provide a clear before-and-after pilot instead of overstating results.</p></article>
+        <div class="portfolio-principle-grid">
+          <article><span>01</span><b>No guilt scoreboard</b><p>Progress is visible without turning a busy week into a productivity contest.</p></article>
+          <article><span>02</span><b>Clear about its limits</b><p>Chill Dude uses built-in tips and saved tasks; it’s not live AI or a counselor.</p></article>
+          <article><span>03</span><b>Personal data stays local</b><p>Tasks and preferences save in the browser on the student’s device.</p></article>
         </div>
       </section>
 
-      <section class="portfolio-section portfolio-evidence">
+      <section class="portfolio-next">
         <div>
-          <div class="eyebrow">EVIDENCE WITH LIMITS</div>
-          <h2>What we know, and what still needs testing.</h2>
-          <p>Survey feedback helped define the problem. Chill Zone includes a pilot tool for tracking task time, missed deadlines, overwhelm, and usefulness before making outcome claims.</p>
-          <a class="text-link" href="evidence.html">Read the sources and proof <span>↗</span></a>
+          <span class="portfolio-eyebrow">04 <i> / </i> WHAT’S NEXT</span>
+          <h2>Try it with students.<br><em>Measure what changes.</em></h2>
+          <p>The next step is a small before-and-after pilot tracking similar task time, missed deadlines, overwhelm, and usefulness. The results—including mixed ones—should be reported honestly.</p>
         </div>
-        <div class="portfolio-evidence-card">
-          <span class="portfolio-evidence-status">PROBLEM EVIDENCE COLLECTED</span>
-          <strong>66.7%</strong>
-          <p>of 12 surveyed students reported feeling overwhelmed.</p>
-          <div class="portfolio-evidence-bar"><i></i></div>
-          <small>Impact measurement is the next step.</small>
-        </div>
+        <a class="portfolio-primary-link" href="evidence.html">See the pilot plan <span aria-hidden="true">↗</span></a>
       </section>
 
-      <section class="portfolio-cta">
-        <div>
-          <div class="eyebrow">PROJECT LINKS</div>
-          <h2>Built for weeks that are already full.</h2>
-        </div>
-        <div>
-          <a class="button primary" href="planner.html">Try the planner</a>
-          <a class="button secondary" href="reset.html">Visit the reset room</a>
-        </div>
-      </section>
+      <footer class="portfolio-footer">Chill Zone <span>·</span> A student project for making busy weeks feel more doable. 💚</footer>
     </main>
-    <footer>Designed for students with jobs. One doable week at a time. 💚</footer>
   </div>
 
   <div class="modal-backdrop" id="taskModal" aria-hidden="true">
